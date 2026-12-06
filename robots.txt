@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalymniosalex2007-oss.github.io/Pink-bear/sitemap.xml
